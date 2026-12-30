@@ -86,6 +86,7 @@ Checklist of the most important security countermeasures when designing, testing
 
 - [yosriady/api-development-tools](https://github.com/yosriady/api-development-tools) - A collection of useful resources for building RESTful HTTP+JSON APIs.
 - [HTTP Security Headers Checker](https://alexi.sh/tools/http-security-headers) - Free online check of an endpoint's response headers (X-Content-Type-Options, X-Frame-Options, Content-Security-Policy, HSTS, Referrer-Policy, Permissions-Policy), useful to verify the Output items above.
+- [OpenAPI Diff & Contract Studio](https://github.com/Liebreich-Software/openapi-contract-studio) - Offline, zero-egress OpenAPI 2.0/3.0/3.1 contract validator, Git-ref breaking-change diff, and OWASP API Top 10 static gate with SARIF 2.1.0 export for VS Code, Open VSX, and JetBrains (free core, optional commercial Pro tier).
 - You don't need JWT, just use a randomly generated API key. If you need asymmetric encryption or tamper prevention, [here are some alternatives to JWT](https://kevin.burke.dev/kevin/things-to-use-instead-of-jwt/).
 
 ---
